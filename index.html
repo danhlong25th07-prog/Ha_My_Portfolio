@@ -1,0 +1,1835 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dương Ngọc Hà My | Hồ Sơ Học Tập – Quản Trị Văn Phòng</title>
+
+    <!-- Phông chữ chuẩn tiếng Việt, sắc nét & thanh lịch -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;600&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+    <style>
+        /*
+        ==========================================================================
+           MODERN OFFICE & EXECUTIVE STATIONERY - DƯƠNG NGỌC HÀ MY (QTVP)
+        ==========================================================================
+        */
+        :root {
+            /* Nền giấy ngà ấm & thẻ trắng sạch */
+            --bg-paper: #F7F5F0;
+            --bg-surface: #FFFFFF;
+            --bg-soft: #F1EFE9;
+            --bg-tint: #EEF3F7;
+
+            /* Bảng màu văn phòng hiện đại: Navy + Teal trầm + Đồng ấm */
+            --navy: #1E3A5F;
+            --navy-dark: #142842;
+            --navy-soft: rgba(30, 58, 95, 0.08);
+            --teal: #2F706B;
+            --teal-soft: rgba(47, 112, 107, 0.10);
+            --brass: #B8834E;
+            --brass-soft: rgba(184, 131, 78, 0.14);
+
+            /* Màu chữ rõ nét */
+            --text-main: #222B35;
+            --text-muted: #566370;
+            --text-light: #788492;
+
+            /* Viền & bóng đổ kiểu bìa hồ sơ */
+            --line: rgba(30, 58, 95, 0.13);
+            --line-strong: rgba(30, 58, 95, 0.28);
+            --shadow-card: 0 10px 28px rgba(20, 40, 66, 0.06), 0 2px 6px rgba(20, 40, 66, 0.04);
+            --shadow-hover: 0 16px 36px rgba(20, 40, 66, 0.11), 0 4px 10px rgba(20, 40, 66, 0.05);
+
+            --radius-lg: 20px;
+            --radius-md: 14px;
+            --radius-sm: 10px;
+            --ease: all 0.35s cubic-bezier(0.22, 0.8, 0.28, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-paper);
+            background-image: radial-gradient(rgba(30, 58, 95, 0.085) 1px, transparent 1px);
+            background-size: 26px 26px;
+            color: var(--text-main);
+            line-height: 1.78;
+            overflow-x: hidden;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        /* Ánh sáng nền nhẹ góc trên */
+        body::before {
+            content: '';
+            position: fixed;
+            top: -18%;
+            right: -12%;
+            width: 55vw;
+            height: 55vw;
+            background: radial-gradient(circle, rgba(47, 112, 107, 0.08) 0%, transparent 70%);
+            z-index: -2;
+            pointer-events: none;
+        }
+
+        body::after {
+            content: '';
+            position: fixed;
+            bottom: -16%;
+            left: -10%;
+            width: 48vw;
+            height: 48vw;
+            background: radial-gradient(circle, rgba(184, 131, 78, 0.09) 0%, transparent 70%);
+            z-index: -2;
+            pointer-events: none;
+        }
+
+        .mono {
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        /* HỌA TIẾT VĂN PHÒNG TRANG TRÍ MỜ */
+        .stationery-bg {
+            position: fixed;
+            z-index: -1;
+            pointer-events: none;
+            opacity: 0.42;
+            animation: floatOffice 18s ease-in-out infinite alternate;
+        }
+
+        @keyframes floatOffice {
+            0% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(3deg); }
+            100% { transform: translateY(8px) rotate(-3deg); }
+        }
+
+        /* THANH ĐIỀU HƯỚNG */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--line);
+            padding: 14px 42px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            text-decoration: none;
+            color: var(--navy);
+        }
+
+        .brand-monogram {
+            width: 36px;
+            height: 36px;
+            border-radius: 9px;
+            background: var(--navy);
+            color: #FFF;
+            font-family: 'Lora', serif;
+            font-weight: 700;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 10px rgba(30, 58, 95, 0.22);
+        }
+
+        .brand-text strong {
+            display: block;
+            font-size: 15px;
+            line-height: 1.2;
+            color: var(--navy-dark);
+        }
+
+        .brand-text span {
+            display: block;
+            font-size: 11px;
+            color: var(--text-light);
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 26px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-muted);
+            padding: 6px 2px;
+            position: relative;
+            transition: var(--ease);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 0;
+            height: 2px;
+            background: var(--brass);
+            border-radius: 2px;
+            transition: width 0.28s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--navy);
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        /* KHUNG NỘI DUNG */
+        .container {
+            max-width: 1120px;
+            margin: 46px auto 72px auto;
+            padding: 0 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 72px;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* HERO: THẺ HỒ SƠ DẠNG FOLDER + BÀI ĐỊNH HƯỚNG */
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 355px 1fr;
+            gap: 42px;
+            align-items: start;
+        }
+
+        .dossier-wrap {
+            position: relative;
+            padding-top: 22px;
+        }
+
+        /* Tai bìa hồ sơ */
+        .folder-tab {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: var(--navy);
+            color: #FFF;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.9px;
+            padding: 7px 18px 8px 16px;
+            border-radius: 12px 12px 0 0;
+            margin-left: 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .folder-tab .status-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #6DD4B1;
+        }
+
+        /* Kẹp giấy đồng trang trí */
+        .paperclip-svg {
+            position: absolute;
+            top: 4px;
+            right: 26px;
+            width: 30px;
+            height: 62px;
+            z-index: 5;
+            filter: drop-shadow(0 3px 5px rgba(20, 40, 66, 0.16));
+        }
+
+        .dossier-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--line);
+            border-top: 4px solid var(--navy);
+            border-radius: 4px var(--radius-lg) var(--radius-lg) var(--radius-lg);
+            padding: 32px 28px 28px 28px;
+            box-shadow: var(--shadow-card);
+            transition: var(--ease);
+        }
+
+        .dossier-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .id-monogram-lg {
+            width: 66px;
+            height: 66px;
+            border-radius: 16px;
+            background: linear-gradient(135deg, var(--navy) 0%, var(--teal) 100%);
+            color: #FFF;
+            font-family: 'Lora', serif;
+            font-size: 25px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 18px;
+            box-shadow: 0 8px 18px rgba(30, 58, 95, 0.22);
+        }
+
+        .dossier-card h1 {
+            font-family: 'Lora', serif;
+            font-size: 27px;
+            line-height: 1.25;
+            color: var(--navy-dark);
+            margin-bottom: 4px;
+        }
+
+        .dossier-major {
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--brass);
+            margin-bottom: 20px;
+        }
+
+        .dossier-fields {
+            list-style: none;
+            border-top: 1px dashed var(--line-strong);
+            padding-top: 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .dossier-fields li {
+            display: grid;
+            grid-template-columns: 76px 1fr;
+            gap: 8px;
+            font-size: 13.5px;
+            line-height: 1.5;
+        }
+
+        .dossier-fields .label {
+            color: var(--text-light);
+            font-weight: 600;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            padding-top: 2px;
+        }
+
+        .dossier-fields .val {
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        .skill-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+            margin-top: 22px;
+            padding-top: 18px;
+            border-top: 1px solid var(--line);
+        }
+
+        .chip {
+            font-size: 11.8px;
+            font-weight: 600;
+            padding: 5px 11px;
+            border-radius: 6px;
+            background: var(--navy-soft);
+            color: var(--navy);
+        }
+
+        .chip.teal {
+            background: var(--teal-soft);
+            color: var(--teal);
+        }
+
+        /* Tờ giới thiệu chính bên phải */
+        .hero-brief {
+            background: var(--bg-surface);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-lg);
+            padding: 38px 42px;
+            box-shadow: var(--shadow-card);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-brief::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 140px;
+            height: 6px;
+            background: linear-gradient(90deg, var(--teal), var(--brass));
+            border-radius: 0 0 0 6px;
+        }
+
+        .brief-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+            margin-bottom: 18px;
+        }
+
+        .badge {
+            font-size: 11.8px;
+            font-weight: 700;
+            padding: 5px 13px;
+            border-radius: 30px;
+            letter-spacing: 0.3px;
+        }
+
+        .badge-navy {
+            background: var(--navy-soft);
+            color: var(--navy);
+        }
+
+        .badge-teal {
+            background: var(--teal-soft);
+            color: var(--teal);
+        }
+
+        .badge-brass {
+            background: var(--brass-soft);
+            color: #8C5F30;
+        }
+
+        .hero-brief h2 {
+            font-family: 'Lora', serif;
+            font-size: 36px;
+            line-height: 1.24;
+            color: var(--navy-dark);
+            margin-bottom: 18px;
+            font-weight: 700;
+        }
+
+        .hero-brief h2 em {
+            color: var(--teal);
+            font-style: italic;
+        }
+
+        .hero-brief p {
+            font-size: 15.2px;
+            color: var(--text-muted);
+            margin-bottom: 14px;
+            text-align: justify;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 26px;
+        }
+
+        .btn-primary {
+            background: var(--navy);
+            color: #FFF;
+            padding: 12px 24px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 13.5px;
+            font-weight: 600;
+            transition: var(--ease);
+            box-shadow: 0 6px 16px rgba(30, 58, 95, 0.22);
+        }
+
+        .btn-primary:hover {
+            background: var(--navy-dark);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: #FFF;
+            color: var(--navy);
+            border: 1.5px solid var(--line-strong);
+            padding: 12px 24px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 13.5px;
+            font-weight: 600;
+            transition: var(--ease);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--teal);
+            color: var(--teal);
+            background: var(--teal-soft);
+            transform: translateY(-2px);
+        }
+
+        /* TIÊU ĐỀ MỤC */
+        .section-header {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 20px;
+            margin-bottom: 26px;
+            border-bottom: 1px solid var(--line);
+            padding-bottom: 14px;
+            flex-wrap: wrap;
+        }
+
+        .section-kicker {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11.5px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.3px;
+            color: var(--brass);
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .section-header h3 {
+            font-family: 'Lora', serif;
+            font-size: 30px;
+            color: var(--navy-dark);
+            line-height: 1.25;
+        }
+
+        .section-desc {
+            font-size: 14px;
+            color: var(--text-light);
+            max-width: 390px;
+        }
+
+        /* LỘ TRÌNH PHÁT TRIỂN NGHỀ NGHIỆP (3 CHẶNG) */
+        .roadmap-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+            position: relative;
+        }
+
+        .roadmap-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-md);
+            padding: 26px 24px;
+            box-shadow: var(--shadow-card);
+            position: relative;
+            transition: var(--ease);
+        }
+
+        .roadmap-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--line-strong);
+        }
+
+        .roadmap-step {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11.5px;
+            font-weight: 600;
+            color: var(--navy);
+            background: var(--navy-soft);
+            padding: 4px 10px;
+            border-radius: 6px;
+            margin-bottom: 14px;
+        }
+
+        .roadmap-card:nth-child(2) .roadmap-step {
+            color: var(--teal);
+            background: var(--teal-soft);
+        }
+
+        .roadmap-card:nth-child(3) .roadmap-step {
+            color: #8C5F30;
+            background: var(--brass-soft);
+        }
+
+        .roadmap-card h4 {
+            font-family: 'Lora', serif;
+            font-size: 20px;
+            color: var(--navy-dark);
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+
+        .roadmap-card p {
+            font-size: 14px;
+            color: var(--text-muted);
+            line-height: 1.72;
+            margin-bottom: 14px;
+        }
+
+        .roadmap-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+            padding-top: 12px;
+            border-top: 1px dashed var(--line);
+        }
+
+        .roadmap-list li {
+            font-size: 13.2px;
+            color: var(--text-main);
+            font-weight: 500;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .roadmap-list li::before {
+            content: '▸';
+            color: var(--brass);
+            font-weight: 700;
+            margin-top: 1px;
+            flex-shrink: 0;
+        }
+
+        /* BỘ LỌC BÀI TẬP 6 TUẦN */
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .filter-btn {
+            background: #FFF;
+            border: 1px solid var(--line);
+            color: var(--text-muted);
+            font-family: 'Be Vietnam Pro', sans-serif;
+            font-size: 12.8px;
+            font-weight: 600;
+            padding: 7px 15px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: var(--ease);
+        }
+
+        .filter-btn:hover {
+            border-color: var(--navy);
+            color: var(--navy);
+        }
+
+        .filter-btn.active {
+            background: var(--navy);
+            border-color: var(--navy);
+            color: #FFF;
+        }
+
+        /* LƯỚI HỒ SƠ THỰC HÀNH 6 TUẦN */
+        .archive-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .week-folder {
+            position: relative;
+            padding-top: 14px;
+            cursor: pointer;
+            transition: var(--ease);
+        }
+
+        .week-folder.hidden {
+            display: none;
+        }
+
+        .week-folder-tab {
+            display: inline-block;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            font-weight: 600;
+            padding: 4px 12px 5px 12px;
+            background: var(--navy-soft);
+            color: var(--navy);
+            border: 1px solid var(--line);
+            border-bottom: none;
+            border-radius: 9px 9px 0 0;
+            margin-left: 14px;
+            transition: var(--ease);
+        }
+
+        .week-folder-body {
+            background: var(--bg-surface);
+            border: 1px solid var(--line);
+            border-radius: 4px var(--radius-md) var(--radius-md) var(--radius-md);
+            padding: 24px 22px 20px 22px;
+            box-shadow: var(--shadow-card);
+            display: flex;
+            flex-direction: column;
+            min-height: 222px;
+            transition: var(--ease);
+        }
+
+        .week-folder:hover .week-folder-tab,
+        .week-folder:focus-visible .week-folder-tab {
+            background: var(--navy);
+            color: #FFF;
+            border-color: var(--navy);
+        }
+
+        .week-folder:hover .week-folder-body,
+        .week-folder:focus-visible .week-folder-body {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--navy);
+        }
+
+        .week-folder:focus-visible { outline: none; }
+
+        .folder-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .doc-tag {
+            font-size: 11.2px;
+            font-weight: 700;
+            padding: 3px 9px;
+            border-radius: 5px;
+            background: var(--teal-soft);
+            color: var(--teal);
+        }
+
+        .doc-tag.brass {
+            background: var(--brass-soft);
+            color: #8C5F30;
+        }
+
+        .doc-code {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            color: var(--text-light);
+        }
+
+        .week-folder h4 {
+            font-family: 'Lora', serif;
+            font-size: 18.5px;
+            color: var(--navy-dark);
+            line-height: 1.35;
+            margin-bottom: 9px;
+            font-weight: 700;
+        }
+
+        .week-folder p {
+            font-size: 13.6px;
+            color: var(--text-muted);
+            line-height: 1.65;
+            flex-grow: 1;
+        }
+
+        .folder-foot {
+            margin-top: 16px;
+            padding-top: 12px;
+            border-top: 1px dashed var(--line);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12.6px;
+            font-weight: 600;
+            color: var(--navy);
+        }
+
+        /* BẢNG SỔ ĐĂNG KÝ HỒ SƠ MINH CHỨNG (PHONG CÁCH VĂN THƯ) */
+        .register-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-card);
+        }
+
+        .register-head {
+            background: var(--navy);
+            color: #FFF;
+            padding: 20px 28px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .register-head h4 {
+            font-family: 'Lora', serif;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .register-head span {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11.5px;
+            opacity: 0.85;
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+        }
+
+        table.doc-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 680px;
+        }
+
+        table.doc-table th {
+            text-align: left;
+            font-size: 11.5px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+            color: var(--text-light);
+            background: var(--bg-soft);
+            padding: 13px 20px;
+            border-bottom: 1px solid var(--line);
+        }
+
+        table.doc-table td {
+            padding: 15px 20px;
+            font-size: 13.8px;
+            color: var(--text-main);
+            border-bottom: 1px solid rgba(30, 58, 95, 0.08);
+            vertical-align: middle;
+        }
+
+        table.doc-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        table.doc-table tbody tr:hover {
+            background: var(--bg-tint);
+        }
+
+        .code-pill {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--navy);
+            background: var(--navy-soft);
+            padding: 3px 8px;
+            border-radius: 5px;
+            white-space: nowrap;
+        }
+
+        .file-btn-sm {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 14px;
+            border-radius: 8px;
+            background: #FFF;
+            border: 1px solid var(--line-strong);
+            color: var(--navy);
+            text-decoration: none;
+            font-size: 12.6px;
+            font-weight: 600;
+            white-space: nowrap;
+            transition: var(--ease);
+        }
+
+        .file-btn-sm:hover {
+            background: var(--navy);
+            border-color: var(--navy);
+            color: #FFF;
+        }
+
+        /* CHECKLIST 7 NGUYÊN TẮC SỬ DỤNG AI (TRÍCH TỪ TUẦN 6) */
+        .checklist-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.15fr;
+            gap: 32px;
+            align-items: start;
+        }
+
+        .checklist-intro {
+            background: linear-gradient(155deg, var(--navy) 0%, var(--navy-dark) 100%);
+            color: #FFF;
+            border-radius: var(--radius-lg);
+            padding: 34px 30px;
+            box-shadow: var(--shadow-card);
+        }
+
+        .checklist-intro .kicker {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            color: #E3BA8D;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .checklist-intro h4 {
+            font-family: 'Lora', serif;
+            font-size: 25px;
+            line-height: 1.3;
+            margin-bottom: 14px;
+        }
+
+        .checklist-intro p {
+            font-size: 14px;
+            line-height: 1.78;
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: 20px;
+        }
+
+        .check-counter {
+            background: rgba(255, 255, 255, 0.11);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            border-radius: 12px;
+            padding: 14px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 13px;
+        }
+
+        .check-counter strong {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 16px;
+            color: #84DEC0;
+        }
+
+        .checklist-sheet {
+            background: var(--bg-surface);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-lg);
+            padding: 20px 26px;
+            box-shadow: var(--shadow-card);
+        }
+
+        .check-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 13px;
+            padding: 13px 6px;
+            border-bottom: 1px dashed var(--line);
+            cursor: pointer;
+            transition: var(--ease);
+            user-select: none;
+        }
+
+        .check-item:last-child { border-bottom: none; }
+
+        .check-item:hover {
+            padding-left: 10px;
+        }
+
+        .check-box {
+            width: 21px;
+            height: 21px;
+            border-radius: 6px;
+            border: 2px solid var(--line-strong);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            margin-top: 2px;
+            font-size: 12px;
+            color: transparent;
+            transition: var(--ease);
+        }
+
+        .check-item.checked .check-box {
+            background: var(--teal);
+            border-color: var(--teal);
+            color: #FFF;
+        }
+
+        .check-item.checked .check-text strong {
+            color: var(--teal);
+        }
+
+        .check-text strong {
+            display: block;
+            font-size: 13.8px;
+            color: var(--navy-dark);
+            line-height: 1.4;
+        }
+
+        .check-text span {
+            font-size: 12.8px;
+            color: var(--text-muted);
+            line-height: 1.55;
+        }
+
+        /* LỜI KẾT */
+        .closing-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-lg);
+            padding: 46px 48px;
+            box-shadow: var(--shadow-card);
+            position: relative;
+            text-align: center;
+        }
+
+        .closing-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 110px;
+            height: 4px;
+            background: var(--brass);
+            border-radius: 0 0 4px 4px;
+        }
+
+        .closing-card h3 {
+            font-family: 'Lora', serif;
+            font-size: 28px;
+            color: var(--navy-dark);
+            margin-bottom: 16px;
+        }
+
+        .closing-card p {
+            max-width: 760px;
+            margin: 0 auto 14px auto;
+            font-size: 15px;
+            color: var(--text-muted);
+            text-align: justify;
+        }
+
+        .sign-area {
+            margin-top: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        .sign-name {
+            font-family: 'Lora', serif;
+            font-size: 25px;
+            font-weight: 700;
+            font-style: italic;
+            color: var(--navy);
+        }
+
+        .office-seal {
+            border: 2px solid var(--navy);
+            border-radius: 50%;
+            width: 74px;
+            height: 74px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 9px;
+            font-weight: 600;
+            color: var(--navy);
+            opacity: 0.72;
+            transform: rotate(-8deg);
+            line-height: 1.3;
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            padding: 0 20px 40px 20px;
+            font-size: 13px;
+            color: var(--text-light);
+        }
+
+        /* MODAL CHI TIẾT BÁO CÁO */
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 2000;
+            background: rgba(20, 40, 66, 0.44);
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            padding: 20px;
+        }
+
+        .modal-dialog {
+            background: #FFF;
+            max-width: 720px;
+            width: 100%;
+            margin: 4% auto;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--line-strong);
+            box-shadow: 0 24px 60px rgba(20, 40, 66, 0.24);
+            overflow: hidden;
+            animation: slideUp 0.28s ease-out;
+            max-height: 86vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(18px) scale(0.98); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        .modal-header {
+            background: var(--navy);
+            color: #FFF;
+            padding: 24px 28px;
+            position: relative;
+        }
+
+        .modal-code {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            color: #E3BA8D;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        .modal-header h3 {
+            font-family: 'Lora', serif;
+            font-size: 23px;
+            line-height: 1.3;
+            padding-right: 40px;
+        }
+
+        .modal-close {
+            position: absolute;
+            right: 20px;
+            top: 20px;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            border: none;
+            background: rgba(255, 255, 255, 0.14);
+            color: #FFF;
+            font-size: 16px;
+            cursor: pointer;
+            transition: var(--ease);
+        }
+
+        .modal-close:hover {
+            background: #FFF;
+            color: var(--navy);
+        }
+
+        .modal-body {
+            padding: 24px 28px;
+            overflow-y: auto;
+        }
+
+        .modal-note {
+            background: var(--bg-soft);
+            border-left: 3px solid var(--teal);
+            padding: 13px 16px;
+            border-radius: 0 10px 10px 0;
+            margin-bottom: 11px;
+            font-size: 14px;
+            color: var(--text-main);
+            line-height: 1.7;
+            text-align: justify;
+        }
+
+        .modal-note.warn {
+            background: #FDF6EE;
+            border-left-color: var(--brass);
+        }
+
+        .modal-footer {
+            padding: 16px 28px 22px 28px;
+            border-top: 1px solid var(--line);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .modal-file-label {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            color: var(--text-light);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 960px) {
+            .navbar {
+                padding: 14px 20px;
+                flex-direction: column;
+                gap: 12px;
+            }
+            .nav-links { gap: 18px; flex-wrap: wrap; justify-content: center; }
+            .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+            .hero-brief { padding: 28px 24px; }
+            .hero-brief h2 { font-size: 29px; }
+            .roadmap-grid,
+            .archive-grid,
+            .checklist-grid {
+                grid-template-columns: 1fr;
+            }
+            .closing-card { padding: 34px 22px; }
+            .stationery-bg { opacity: 0.22; transform: scale(0.75); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HỌA TIẾT VĂN PHÒNG NHẸ NHÀNG TRÊN NỀN -->
+    <!-- Bìa hồ sơ mờ góc trên trái -->
+    <svg class="stationery-bg" style="top: 14%; left: 2%; width: 78px; height: 64px; animation-duration: 20s;" viewBox="0 0 80 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M6 16C6 12.6863 8.68629 10 12 10H30L36 17H68C71.3137 17 74 19.6863 74 23V50C74 53.3137 71.3137 56 68 56H12C8.68629 56 6 53.3137 6 50V16Z" stroke="#1E3A5F" stroke-width="2" stroke-opacity="0.35" fill="#1E3A5F" fill-opacity="0.05"/>
+        <line x1="18" y1="30" x2="62" y2="30" stroke="#1E3A5F" stroke-opacity="0.25" stroke-width="2" stroke-linecap="round"/>
+        <line x1="18" y1="39" x2="48" y2="39" stroke="#2F706B" stroke-opacity="0.3" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+
+    <!-- Lịch bàn nhỏ mờ góc dưới phải -->
+    <svg class="stationery-bg" style="bottom: 8%; right: 2.5%; width: 72px; height: 72px; animation-duration: 22s; animation-delay: -4s;" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="10" y="16" width="52" height="46" rx="7" stroke="#B8834E" stroke-width="2" stroke-opacity="0.45" fill="#FFFFFF" fill-opacity="0.45"/>
+        <line x1="10" y1="29" x2="62" y2="29" stroke="#B8834E" stroke-width="2" stroke-opacity="0.45"/>
+        <line x1="23" y1="10" x2="23" y2="21" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.4"/>
+        <line x1="49" y1="10" x2="49" y2="21" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.4"/>
+        <circle cx="24" cy="40" r="2.2" fill="#2F706B" fill-opacity="0.45"/>
+        <circle cx="36" cy="40" r="2.2" fill="#1E3A5F" fill-opacity="0.28"/>
+        <circle cx="48" cy="40" r="2.2" fill="#1E3A5F" fill-opacity="0.28"/>
+        <circle cx="24" cy="51" r="2.2" fill="#1E3A5F" fill-opacity="0.28"/>
+        <circle cx="36" cy="51" r="2.2" fill="#B8834E" fill-opacity="0.55"/>
+    </svg>
+
+    <!-- THANH ĐIỀU HƯỚNG -->
+    <header class="navbar">
+        <a href="#hero" class="nav-brand">
+            <span class="brand-monogram">HM</span>
+            <div class="brand-text">
+                <strong>Dương Ngọc Hà My</strong>
+                <span>Quản trị văn phòng • USSH</span>
+            </div>
+        </a>
+        <nav aria-label="Điều hướng chính">
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Giới thiệu</a></li>
+                <li><a href="#roadmap">Lộ trình nghề nghiệp</a></li>
+                <li><a href="#archive">Bài tập 6 tuần</a></li>
+                <li><a href="#register">Sổ lưu trữ</a></li>
+                <li><a href="#principles">Nguyên tắc AI</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- HERO: THẺ HỒ SƠ (KHÔNG AVATAR) & BÀI ĐỊNH HƯỚNG -->
+        <section id="hero" class="hero-grid reveal">
+            <div class="dossier-wrap">
+                <!-- Kẹp giấy đồng -->
+                <svg class="paperclip-svg" viewBox="0 0 32 68" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M22 18V47C22 53.6274 16.6274 59 10 59C3.37258 59 -2 53.6274 -2 47" transform="translate(8 0)" stroke="none"/>
+                    <path d="M23 17V47C23 53.0751 18.0751 58 12 58C5.92487 58 1 53.0751 1 47V14C1 9.58172 4.58172 6 9 6C13.4183 6 17 9.58172 17 14V44C17 46.7614 14.7614 49 12 49C9.23858 49 7 46.7614 7 44V20" transform="translate(4 2)" stroke="#B8834E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+
+                <div class="folder-tab">
+                    <span class="status-dot"></span> HỒ SƠ • 25032000
+                </div>
+
+                <div class="dossier-card">
+                    <div class="id-monogram-lg">HM</div>
+                    <h1>Dương Ngọc Hà My</h1>
+                    <p class="dossier-major">Quản trị văn phòng</p>
+
+                    <ul class="dossier-fields">
+                        <li>
+                            <span class="label">Trường</span>
+                            <span class="val">ĐH Khoa học Xã hội và Nhân văn, ĐHQGHN</span>
+                        </li>
+                        <li>
+                            <span class="label">Mã SV</span>
+                            <span class="val mono">25032000</span>
+                        </li>
+                        <li>
+                            <span class="label">Ngành</span>
+                            <span class="val">Quản trị văn phòng</span>
+                        </li>
+                        <li>
+                            <span class="label">Học phần</span>
+                            <span class="val">Nhập môn Công nghệ số &amp; Ứng dụng AI</span>
+                        </li>
+                    </ul>
+
+                    <div class="skill-chips">
+                        <span class="chip">Tin học văn phòng</span>
+                        <span class="chip">Giao tiếp</span>
+                        <span class="chip teal">Quản lý thời gian</span>
+                        <span class="chip teal">Xử lý tình huống</span>
+                        <span class="chip">AI &amp; Chuyển đổi số</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-brief">
+                <div class="brief-meta">
+                    <span class="badge badge-navy">VNU – USSH</span>
+                    <span class="badge badge-teal">Hành chính &amp; Văn phòng hiện đại</span>
+                    <span class="badge badge-brass">Chuyển đổi số &amp; AI</span>
+                </div>
+                <h2>Định hướng tương lai với ngành <em>Quản trị văn phòng</em></h2>
+                <p>Là một sinh viên ngành Quản trị văn phòng, em mong muốn trong tương lai có thể vận dụng tốt những kiến thức đã học vào công việc thực tế. Trước mắt, em sẽ cố gắng hoàn thành tốt chương trình học, trau dồi kiến thức chuyên môn và phát triển các kỹ năng cần thiết như giao tiếp, tin học văn phòng, quản lý thời gian và xử lý tình huống.</p>
+                <p>Sau khi tốt nghiệp, em định hướng làm việc tại các doanh nghiệp hoặc cơ quan, tổ chức với những vị trí như nhân viên hành chính, thư ký, trợ lý hoặc chuyên viên văn phòng. Trong quá trình làm việc, em mong muốn tích lũy kinh nghiệm, nâng cao năng lực chuyên môn và từng bước phát triển lên những vị trí quản lý.</p>
+                <p>Bên cạnh đó, em sẽ chủ động học hỏi, cập nhật công nghệ mới, đặc biệt là ứng dụng AI và chuyển đổi số trong công tác văn phòng. Em hy vọng với sự nỗ lực và tinh thần cầu tiến, bản thân sẽ trở thành một người làm việc chuyên nghiệp, có trách nhiệm và có thể phát triển lâu dài trong lĩnh vực Quản trị văn phòng.</p>
+                <div class="hero-actions">
+                    <a href="#archive" class="btn-primary">Xem hồ sơ 6 tuần</a>
+                    <a href="#register" class="btn-secondary">Mở sổ lưu trữ PDF</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- LỘ TRÌNH NGHỀ NGHIỆP -->
+        <section id="roadmap" class="reveal">
+            <div class="section-header">
+                <div>
+                    <span class="section-kicker">Mục tiêu &amp; Kế hoạch</span>
+                    <h3>Lộ trình phát triển</h3>
+                </div>
+                <p class="section-desc">Các chặng mục tiêu từ giảng đường đến công việc thực tế và phát triển lâu dài trong ngành Quản trị văn phòng.</p>
+            </div>
+
+            <div class="roadmap-grid">
+                <article class="roadmap-card">
+                    <span class="roadmap-step">GIAI ĐOẠN 01 • HIỆN TẠI</span>
+                    <h4>Xây dựng nền tảng vững chắc</h4>
+                    <p>Tập trung hoàn thành tốt chương trình học tại USSH và rèn luyện những kỹ năng làm việc thiết yếu.</p>
+                    <ul class="roadmap-list">
+                        <li>Nắm vững chuyên môn Quản trị văn phòng</li>
+                        <li>Thành thạo tin học văn phòng &amp; giao tiếp</li>
+                        <li>Quản lý thời gian, xử lý tình huống</li>
+                    </ul>
+                </article>
+
+                <article class="roadmap-card">
+                    <span class="roadmap-step">GIAI ĐOẠN 02 • SAU TỐT NGHIỆP</span>
+                    <h4>Gia nhập môi trường công sở</h4>
+                    <p>Vận dụng kiến thức vào quy trình thực tế tại các doanh nghiệp, cơ quan và tổ chức.</p>
+                    <ul class="roadmap-list">
+                        <li>Nhân viên hành chính / Chuyên viên văn phòng</li>
+                        <li>Thư ký, trợ lý điều hành</li>
+                        <li>Chủ động cập nhật AI &amp; chuyển đổi số</li>
+                    </ul>
+                </article>
+
+                <article class="roadmap-card">
+                    <span class="roadmap-step">GIAI ĐOẠN 03 • DÀI HẠN</span>
+                    <h4>Phát triển lên vị trí quản lý</h4>
+                    <p>Tích lũy kinh nghiệm điều phối, tổ chức văn phòng chuyên nghiệp và có trách nhiệm.</p>
+                    <ul class="roadmap-list">
+                        <li>Nâng cao năng lực chuyên môn sâu</li>
+                        <li>Quản lý công tác hành chính hiện đại</li>
+                        <li>Gắn bó và phát triển bền vững với nghề</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- HỒ SƠ THỰC HÀNH 6 TUẦN -->
+        <section id="archive" class="reveal">
+            <div class="section-header">
+                <div>
+                    <span class="section-kicker">Nhật ký học phần</span>
+                    <h3>Hồ sơ thực hành 6 tuần</h3>
+                </div>
+                <div class="filter-bar" role="tablist" aria-label="Lọc bài tập">
+                    <button class="filter-btn active" type="button" data-filter="all">Tất cả (6)</button>
+                    <button class="filter-btn" type="button" data-filter="ops">Quản lý &amp; Cộng tác</button>
+                    <button class="filter-btn" type="button" data-filter="academic">Học thuật</button>
+                    <button class="filter-btn" type="button" data-filter="ai">Ứng dụng AI</button>
+                </div>
+            </div>
+
+            <div class="archive-grid" id="archiveGrid">
+                <div class="week-folder" data-category="ops" role="button" tabindex="0" onclick="openModal('w1')" onkeydown="handleKey(event, 'w1')">
+                    <span class="week-folder-tab">TUẦN 01</span>
+                    <div class="week-folder-body">
+                        <div class="folder-top">
+                            <span class="doc-tag">Văn thư số</span>
+                            <span class="doc-code">BC-01</span>
+                        </div>
+                        <h4>Thao tác cơ bản với tệp tin và thư mục</h4>
+                        <p>Tổ chức thư mục thực hành trên ổ D:, tạo, đổi tên, sao chép, di chuyển, xóa và khôi phục tệp tin bằng File Explorer.</p>
+                        <div class="folder-foot">
+                            <span>Xem tóm tắt</span>
+                            <span>→</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="week-folder" data-category="academic" role="button" tabindex="0" onclick="openModal('w2')" onkeydown="handleKey(event, 'w2')">
+                    <span class="week-folder-tab">TUẦN 02</span>
+                    <div class="week-folder-body">
+                        <div class="folder-top">
+                            <span class="doc-tag brass">Nghiên cứu</span>
+                            <span class="doc-code">BC-02</span>
+                        </div>
+                        <h4>Tìm kiếm và đánh giá thông tin học thuật</h4>
+                        <p>Thu thập, thẩm định 10 tài liệu về tác động của mạng xã hội đến kết quả học tập sinh viên theo 5 tiêu chí.</p>
+                        <div class="folder-foot">
+                            <span>Xem tóm tắt</span>
+                            <span>→</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="week-folder" data-category="ai" role="button" tabindex="0" onclick="openModal('w3')" onkeydown="handleKey(event, 'w3')">
+                    <span class="week-folder-tab">TUẦN 03</span>
+                    <div class="week-folder-body">
+                        <div class="folder-top">
+                            <span class="doc-tag">Prompting</span>
+                            <span class="doc-code">BC-03</span>
+                        </div>
+                        <h4>Viết Prompt hiệu quả cho học tập</h4>
+                        <p>So sánh 3 cấp độ câu lệnh trên ChatGPT qua 3 tác vụ: tóm tắt văn bản, giải thích lạm phát và tạo đề ôn tập quang hợp.</p>
+                        <div class="folder-foot">
+                            <span>Xem tóm tắt</span>
+                            <span>→</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="week-folder" data-category="ops" role="button" tabindex="0" onclick="openModal('w4')" onkeydown="handleKey(event, 'w4')">
+                    <span class="week-folder-tab">TUẦN 04</span>
+                    <div class="week-folder-body">
+                        <div class="folder-top">
+                            <span class="doc-tag brass">Làm việc nhóm</span>
+                            <span class="doc-code">BC-04</span>
+                        </div>
+                        <h4>Công cụ hợp tác trực tuyến</h4>
+                        <p>Điều phối dự án nhóm 04 bằng Trello, Google Docs, Google Drive (3 cấp thư mục) và Discord trong 1 tuần.</p>
+                        <div class="folder-foot">
+                            <span>Xem tóm tắt</span>
+                            <span>→</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="week-folder" data-category="ai" role="button" tabindex="0" onclick="openModal('w5')" onkeydown="handleKey(event, 'w5')">
+                    <span class="week-folder-tab">TUẦN 05</span>
+                    <div class="week-folder-body">
+                        <div class="folder-top">
+                            <span class="doc-tag">AI tạo sinh</span>
+                            <span class="doc-code">BC-05</span>
+                        </div>
+                        <h4>Sử dụng AI tạo sinh hỗ trợ nội dung</h4>
+                        <p>Ứng dụng công cụ AI hỗ trợ xây dựng, biên tập nội dung thuyết trình và sản phẩm trực quan có kiểm chứng nguồn.</p>
+                        <div class="folder-foot">
+                            <span>Xem tóm tắt</span>
+                            <span>→</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="week-folder" data-category="ai academic" role="button" tabindex="0" onclick="openModal('w6')" onkeydown="handleKey(event, 'w6')">
+                    <span class="week-folder-tab">TUẦN 06</span>
+                    <div class="week-folder-body">
+                        <div class="folder-top">
+                            <span class="doc-tag brass">Liêm chính</span>
+                            <span class="doc-code">BC-06</span>
+                        </div>
+                        <h4>Sử dụng AI có trách nhiệm</h4>
+                        <p>Tìm hiểu chính sách AI của ĐHQGHN, phân tích ranh giới đạo đức và lập 7 nguyên tắc sử dụng AI cá nhân.</p>
+                        <div class="folder-foot">
+                            <span>Xem tóm tắt</span>
+                            <span>→</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SỔ ĐĂNG KÝ HỒ SƠ MINH CHỨNG (STYLE HÀNH CHÍNH - VĂN PHÒNG) -->
+        <section id="register" class="reveal">
+            <div class="section-header">
+                <div>
+                    <span class="section-kicker">Kho minh chứng</span>
+                    <h3>Danh mục báo cáo PDF</h3>
+                </div>
+                <p class="section-desc">Trình bày theo dạng sổ quản lý hồ sơ, nhấn "Mở PDF" để xem trực tiếp từng báo cáo.</p>
+            </div>
+
+            <div class="register-card">
+                <div class="register-head">
+                    <h4>Sổ Lưu Trữ Bài Tập Thực Hành</h4>
+                    <span>Thư mục: Dương Ngọc Hà My • 06 văn bản</span>
+                </div>
+                <div class="table-wrap">
+                    <table class="doc-table">
+                        <thead>
+                            <tr>
+                                <th>Mã hồ sơ</th>
+                                <th>Tên báo cáo</th>
+                                <th>Định dạng</th>
+                                <th>Tác vụ</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="code-pill">BC-01</span></td>
+                                <td><strong>Tuần 1:</strong> Thao tác cơ bản với tệp tin và thư mục</td>
+                                <td class="mono" style="font-size:12px; color:#566370;">Tuan1_BaoCao.pdf.pdf</td>
+                                <td><a class="file-btn-sm" href="Tuan1_BaoCao.pdf.pdf" target="_blank" rel="noopener">Mở PDF ↗</a></td>
+                            </tr>
+                            <tr>
+                                <td><span class="code-pill">BC-02</span></td>
+                                <td><strong>Tuần 2:</strong> Tìm kiếm và đánh giá thông tin học thuật</td>
+                                <td class="mono" style="font-size:12px; color:#566370;">Tuan2_BaoCao.pdf.pdf</td>
+                                <td><a class="file-btn-sm" href="Tuan2_BaoCao.pdf.pdf" target="_blank" rel="noopener">Mở PDF ↗</a></td>
+                            </tr>
+                            <tr>
+                                <td><span class="code-pill">BC-03</span></td>
+                                <td><strong>Tuần 3:</strong> Viết Prompt hiệu quả cho các tác vụ học tập</td>
+                                <td class="mono" style="font-size:12px; color:#566370;">Tuan3_BaoCao.pdf.pdf</td>
+                                <td><a class="file-btn-sm" href="Tuan3_BaoCao.pdf.pdf" target="_blank" rel="noopener">Mở PDF ↗</a></td>
+                            </tr>
+                            <tr>
+                                <td><span class="code-pill">BC-04</span></td>
+                                <td><strong>Tuần 4:</strong> Sử dụng công cụ hợp tác trực tuyến</td>
+                                <td class="mono" style="font-size:12px; color:#566370;">Tuan4_BaoCao.pdf.pdf</td>
+                                <td><a class="file-btn-sm" href="Tuan4_BaoCao.pdf.pdf" target="_blank" rel="noopener">Mở PDF ↗</a></td>
+                            </tr>
+                            <tr>
+                                <td><span class="code-pill">BC-05</span></td>
+                                <td><strong>Tuần 5:</strong> Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung</td>
+                                <td class="mono" style="font-size:12px; color:#566370;">Tuan5_BaoCao.pdf.pdf</td>
+                                <td><a class="file-btn-sm" href="Tuan5_BaoCao.pdf.pdf" target="_blank" rel="noopener">Mở PDF ↗</a></td>
+                            </tr>
+                            <tr>
+                                <td><span class="code-pill">BC-06</span></td>
+                                <td><strong>Tuần 6:</strong> Sử dụng AI có trách nhiệm trong học tập và nghiên cứu</td>
+                                <td class="mono" style="font-size:12px; color:#566370;">Tuan6_BaoCao.pdf.pdf</td>
+                                <td><a class="file-btn-sm" href="Tuan6_BaoCao.pdf.pdf" target="_blank" rel="noopener">Mở PDF ↗</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- CHECKLIST 7 NGUYÊN TẮC DÙNG AI (TỪ BÁO CÁO TUẦN 6) -->
+        <section id="principles" class="reveal">
+            <div class="checklist-grid">
+                <div class="checklist-intro">
+                    <span class="kicker">Tác phong số • Tuần 6</span>
+                    <h4>7 nguyên tắc sử dụng AI có trách nhiệm</h4>
+                    <p>Được đúc kết từ báo cáo Tuần 6, bộ nguyên tắc này giúp em giữ sự minh bạch, bảo mật dữ liệu và tư duy độc lập khi ứng dụng AI vào học tập cũng như công tác hành chính – văn phòng sau này.</p>
+                    <div class="check-counter">
+                        <span>Mức độ tự kiểm tra</span>
+                        <strong id="checkCount">7 / 7</strong>
+                    </div>
+                </div>
+
+                <div class="checklist-sheet" id="checklistSheet">
+                    <div class="check-item checked" onclick="toggleCheck(this)">
+                        <div class="check-box">✓</div>
+                        <div class="check-text">
+                            <strong>1. Dùng AI hỗ trợ, không thay thế tư duy</strong>
+                            <span>Luôn khởi đầu từ ý tưởng cá nhân; AI chỉ mở rộng hoặc rà soát.</span>
+                        </div>
+                    </div>
+                    <div class="check-item checked" onclick="toggleCheck(this)">
+                        <div class="check-box">✓</div>
+                        <div class="check-text">
+                            <strong>2. Tôn trọng đạo đức học thuật</strong>
+                            <span>Không nộp nguyên văn sản phẩm AI như bài làm tự thân.</span>
+                        </div>
+                    </div>
+                    <div class="check-item checked" onclick="toggleCheck(this)">
+                        <div class="check-box">✓</div>
+                        <div class="check-text">
+                            <strong>3. Kiểm chứng từ nhiều nguồn độc lập</strong>
+                            <span>Đối chiếu số liệu và dẫn chứng qua tài liệu học thuật đáng tin cậy.</span>
+                        </div>
+                    </div>
+                    <div class="check-item checked" onclick="toggleCheck(this)">
+                        <div class="check-box">✓</div>
+                        <div class="check-text">
+                            <strong>4. Trích dẫn minh bạch và đầy đủ</strong>
+                            <span>Ghi rõ tên công cụ, phiên bản, thời điểm và mục đích hỗ trợ.</span>
+                        </div>
+                    </div>
+                    <div class="check-item checked" onclick="toggleCheck(this)">
+                        <div class="check-box">✓</div>
+                        <div class="check-text">
+                            <strong>5. Bảo mật dữ liệu cá nhân và tổ chức</strong>
+                            <span>Không đưa thông tin nhạy cảm hay tài liệu nội bộ lên AI công khai.</span>
+                        </div>
+                    </div>
+                    <div class="check-item checked" onclick="toggleCheck(this)">
+                        <div class="check-box">✓</div>
+                        <div class="check-text">
+                            <strong>6. Giữ công bằng trong học tập</strong>
+                            <span>Không sử dụng AI để tạo lợi thế thiếu công bằng khi kiểm tra, thi cử.</span>
+                        </div>
+                    </div>
+                    <div class="check-item checked" onclick="toggleCheck(this)">
+                        <div class="check-box">✓</div>
+                        <div class="check-text">
+                            <strong>7. Duy trì thói quen tự học song song</strong>
+                            <span>Thường xuyên đọc tài liệu gốc, ghi chép tay và tự giải quyết vấn đề.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LỜI KẾT -->
+        <section id="closing" class="closing-card reveal">
+            <h3>Khép lại học phần</h3>
+            <p>Sáu tuần thực hành giúp em rèn luyện từ những thao tác tổ chức tệp tin căn bản, đánh giá tài liệu học thuật, làm việc nhóm trực tuyến cho đến cách khai thác và kiểm soát công cụ AI một cách có trách nhiệm.</p>
+            <p>Đây là nền tảng thiết thực để em tiếp tục hoàn thiện kỹ năng nghiệp vụ, sẵn sàng thích ứng với quá trình chuyển đổi số và theo đuổi con đường làm việc chuyên nghiệp, lâu dài trong lĩnh vực Quản trị văn phòng.</p>
+            <div class="sign-area">
+                <span class="sign-name">Dương Ngọc Hà My</span>
+                <div class="office-seal" aria-hidden="true">
+                    <span>USSH</span>
+                    <span>QTVP</span>
+                    <span>25032000</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        Hồ sơ học tập cá nhân • Dương Ngọc Hà My (MSSV: 25032000) • Trường ĐH Khoa học Xã hội và Nhân văn – ĐHQGHN
+    </footer>
+
+    <!-- MODAL CHI TIẾT -->
+    <div id="detailModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-dialog">
+            <div class="modal-header">
+                <button class="modal-close" type="button" aria-label="Đóng" onclick="closeModal()">✕</button>
+                <span class="modal-code" id="modalCode"></span>
+                <h3 id="modalTitle"></h3>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+            <div class="modal-footer">
+                <span class="modal-file-label" id="modalFileName"></span>
+                <a class="btn-primary" id="modalPdfBtn" href="#" target="_blank" rel="noopener">Mở báo cáo PDF ↗</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Cuộn mượt có bù chiều cao thanh điều hướng
+        document.querySelectorAll('.nav-links a, .hero-actions a, .nav-brand').forEach(link => {
+            link.addEventListener('click', function (e) {
+                const targetId = this.getAttribute('href');
+                if (targetId && targetId.startsWith('#')) {
+                    const target = document.querySelector(targetId);
+                    if (target) {
+                        e.preventDefault();
+                        window.scrollTo({
+                            top: target.offsetTop - 84,
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+
+        // Đánh dấu mục đang xem trên navbar
+        const navLinks = document.querySelectorAll('.nav-links a');
+        const sections = document.querySelectorAll('main section[id]');
+        const navObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.getAttribute('id');
+                    navLinks.forEach(a => {
+                        a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+                    });
+                }
+            });
+        }, { rootMargin: '-35% 0px -55% 0px' });
+        sections.forEach(sec => navObserver.observe(sec));
+
+        // Hiệu ứng hiện dần khi cuộn trang
+        const revealObserver = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+        // Bộ lọc danh mục bài tập 6 tuần
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const folders = document.querySelectorAll('.week-folder');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filter = btn.dataset.filter;
+                folders.forEach(folder => {
+                    const categories = folder.dataset.category.split(' ');
+                    const show = filter === 'all' || categories.includes(filter);
+                    folder.classList.toggle('hidden', !show);
+                });
+            });
+        });
+
+        // Tích / bỏ tích checklist 7 nguyên tắc AI
+        function toggleCheck(el) {
+            el.classList.toggle('checked');
+            const total = document.querySelectorAll('#checklistSheet .check-item').length;
+            const done = document.querySelectorAll('#checklistSheet .check-item.checked').length;
+            document.getElementById('checkCount').textContent = done + ' / ' + total;
+        }
+
+        // Dữ liệu chi tiết khớp đúng nội dung 6 báo cáo PDF
+        const weeksData = {
+            w1: {
+                code: 'BC-01 • TUẦN 01',
+                title: 'Thao tác cơ bản với tệp tin và thư mục',
+                file: 'Tuan1_BaoCao.pdf.pdf',
+                items: [
+                    'Mở Windows File Explorer (Windows + E), truy cập ổ đĩa Local Disk (D:) và tạo thư mục gốc ThưcHanh_DuongNgocHaMy cùng thư mục con TaiLieu.',
+                    'Thực hành tạo tệp văn bản GhiChu.txt và đổi tên thành GhiChuQuanTrong.txt.',
+                    'Luyện tập phân biệt sao chép (Copy & Paste – Ctrl+C / Ctrl+V) đối với GhiChuQuanTrong.txt và di chuyển (Cut & Paste – Ctrl+X / Ctrl+V) tệp DiChuyen.txt sang thư mục TaiLieu.',
+                    'Thực hiện xóa tạm thời vào Thùng rác (Recycle Bin) rồi khôi phục bằng Restore, đồng thời xóa vĩnh viễn bằng tổ hợp phím Shift + Delete.'
+                ]
+            },
+            w2: {
+                code: 'BC-02 • TUẦN 02',
+                title: 'Tìm kiếm và đánh giá thông tin học thuật',
+                file: 'Tuan2_BaoCao.pdf.pdf',
+                items: [
+                    'Chủ đề nghiên cứu: "Tác động của mạng xã hội đến kết quả học tập của sinh viên".',
+                    'Tìm kiếm trên Google Scholar, SpringerLink và arXiv bằng các từ khóa tiếng Anh (social media and academic performance, impact of social media on students, digital distraction and learning outcomes).',
+                    'Thu thập và lập bảng tổng hợp 10 tài liệu giai đoạn 2019–2025 (Kim et al. 2024; Jamil et al. 2020; Khan 2024; Adhikari 2024; Muhamad 2025; Giunchiglia et al. 2020; Lukose & Agbeyangi 2025; Selwyn 2019; Bates 2022; Candia et al. 2022).',
+                    'Đánh giá độ tin cậy dựa trên 5 tiêu chí: Tác giả, Cơ quan xuất bản, Phương pháp nghiên cứu, Trích dẫn và Tính cập nhật; ghi nhận tác động hai mặt của mạng xã hội và vai trò trung gian của động lực học tập, sự kiên trì (grit).'
+                ]
+            },
+            w3: {
+                code: 'BC-03 • TUẦN 03',
+                title: 'Viết Prompt hiệu quả cho các tác vụ học tập',
+                file: 'Tuan3_BaoCao.pdf.pdf',
+                items: [
+                    'Thử nghiệm 3 cấp độ prompt (Cơ bản – Cải tiến – Nâng cao) trên ChatGPT nhằm đánh giá mức độ chi tiết và chất lượng đầu ra.',
+                    'Tác vụ 1 – Tóm tắt tài liệu: đoạn văn về Kinh tế thị trường định hướng XHCN ở Việt Nam (ràng buộc 150 từ, 3 bullet points, 1 câu kết luận, đóng vai giảng viên đại học).',
+                    'Tác vụ 2 – Giải thích khái niệm: "lạm phát" kèm ví dụ thực tế (ly trà sữa, ổ bánh mì), so sánh với giảm phát và ứng dụng quản lý chi tiêu cá nhân.',
+                    'Tác vụ 3 – Tạo bộ câu hỏi ôn tập chủ đề "quang hợp": 5 câu trắc nghiệm có đáp án, 3 câu tự luận và 2 câu vận dụng thực tế phân theo nhận biết, thông hiểu, vận dụng.'
+                ]
+            },
+            w4: {
+                code: 'BC-04 • TUẦN 04',
+                title: 'Sử dụng công cụ hợp tác trực tuyến',
+                file: 'Tuan4_BaoCao.pdf.pdf',
+                items: [
+                    'Tham gia dự án nhóm 04 (5 thành viên): "Xây dựng Kế hoạch Marketing cho Sản phẩm Ứng dụng Di động" (07–13/04/2026) với vai trò Trưởng nhóm kiêm phụ trách phân tích thị trường.',
+                    'Phối hợp 4 công cụ: Trello (bảng [CNTT2-N04] Marketing App Project với cột To Do, In Progress, Done, Blocked & Power-Up Calendar), Google Docs ([N04] Kế hoạch Marketing - Bản chính), Google Drive (3 cấp thư mục, 12 tệp tuân thủ quy tắc đặt tên) và Discord (CNTT2-Nhom04 với 5 kênh, 71 lượt tương tác).',
+                    'Xử lý 3 thách thức thực tế: mức độ tham gia không đồng đều (họp video 20 phút, chốt cập nhật trước 22h), xung đột nội dung Google Docs (Suggestion Mode & Nhật ký chỉnh sửa) và đặt tên tệp lộn xộn (ghim hướng dẫn tại #resources).'
+                ]
+            },
+            w5: {
+                code: 'BC-05 • TUẦN 05',
+                title: 'Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung',
+                file: 'Tuan5_BaoCao.pdf.pdf',
+                items: [
+                    'Tiêu đề báo cáo: "Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung".',
+                    'Báo cáo trình bày chính sách AI của ĐHQGHN (năm học 2025–2026), quy trình sử dụng ChatGPT (GPT-4o) chuẩn bị bài thuyết trình 15 phút về AI & dữ liệu lớn trong đô thị thông minh, kiểm chứng số liệu McKinsey (2023) và bổ sung góc nhìn phản biện.',
+                    'Đính kèm tham chiếu tệp infographic_su_dung_ai_co_trach_nhiem.html cùng bộ 7 nguyên tắc cá nhân khi làm việc với AI.'
+                ],
+                note: 'Ghi chú rà soát: Nội dung tệp Tuan5_BaoCao.pdf hiện trùng với phần nội dung báo cáo Tuần 6 — bạn nên kiểm tra lại trước khi nộp chính thức nếu có bản thiết kế riêng cho Tuần 5.'
+            },
+            w6: {
+                code: 'BC-06 • TUẦN 06',
+                title: 'Sử dụng AI có trách nhiệm trong học tập và nghiên cứu',
+                file: 'Tuan6_BaoCao.pdf.pdf',
+                items: [
+                    'Tổng hợp chính sách của ĐHQGHN về việc đưa học phần trực tuyến bắt buộc "Nhập môn công nghệ số và ứng dụng trí tuệ nhân tạo" vào giảng dạy từ năm học 2025–2026 cùng 5 nguyên tắc cốt lõi.',
+                    'Thực hành dùng ChatGPT (GPT-4o, 11/2024) chuẩn bị thuyết trình 15 phút: "Ứng dụng AI và dữ liệu lớn trong quản lý đô thị thông minh" (Singapore, Seoul, Barcelona; kiểm chứng số liệu McKinsey 2023 giảm 15–20% chi phí vận hành và 10–15% khí thải đô thị; bổ sung liên hệ Hà Nội, TP.HCM, Đà Nẵng).',
+                    'Phân tích ranh giới hỗ trợ hợp lý – vùng xám – gian lận học thuật, vấn đề sở hữu trí tuệ, nguy cơ mòn chột tư duy và ảo giác AI.',
+                    'Xây dựng bộ 7 nguyên tắc cá nhân và tài liệu infographic_su_dung_ai_co_trach_nhiem.html (tham khảo McKinsey 2023, UNESCO 2023, ĐHQGHN 2024, WEF 2023, OpenAI 2024).'
+                ]
+            }
+        };
+
+        const modal = document.getElementById('detailModal');
+
+        function openModal(key) {
+            const data = weeksData[key];
+            if (!data) return;
+            document.getElementById('modalCode').textContent = data.code;
+            document.getElementById('modalTitle').textContent = data.title;
+            document.getElementById('modalFileName').textContent = 'Tệp: ' + data.file;
+            document.getElementById('modalPdfBtn').href = data.file;
+
+            const body = document.getElementById('modalBody');
+            body.innerHTML = '';
+            data.items.forEach(text => {
+                const div = document.createElement('div');
+                div.className = 'modal-note';
+                div.textContent = text;
+                body.appendChild(div);
+            });
+            if (data.note) {
+                const warn = document.createElement('div');
+                warn.className = 'modal-note warn';
+                warn.textContent = data.note;
+                body.appendChild(warn);
+            }
+
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        function handleKey(event, key) {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                openModal(key);
+            }
+        }
+
+        window.addEventListener('click', e => {
+            if (e.target === modal) closeModal();
+        });
+
+        window.addEventListener('keydown', e => {
+            if (e.key === 'Escape' && modal.style.display === 'block') closeModal();
+        });
+    </script>
+</body>
+</html>
